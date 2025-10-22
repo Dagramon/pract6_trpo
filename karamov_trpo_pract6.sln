@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34511.84
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "karamov_trpo_pract6", "karamov_trpo_pract6.csproj", "{3AA51F15-7BCF-4978-ACB9-79B2F09770AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3AA51F15-7BCF-4978-ACB9-79B2F09770AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AA51F15-7BCF-4978-ACB9-79B2F09770AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AA51F15-7BCF-4978-ACB9-79B2F09770AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AA51F15-7BCF-4978-ACB9-79B2F09770AF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5F126FF0-4C17-474D-B315-46041108A9C1}
+	EndGlobalSection
+EndGlobal
